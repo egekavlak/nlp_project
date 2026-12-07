@@ -1,0 +1,7 @@
+torch
+gensim
+scikit-learn
+pandas
+numpy
+matplotlib
+tqdm

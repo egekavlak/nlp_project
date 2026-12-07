@@ -1,0 +1,308 @@
+##### --model mlp --embedding glove --max-len 512
+== mlp_glove_lam1.0_len512 on mps
+[glove] embedding coverage: 27531/30002 vocab words
+epoch 01  train 3.0325  val 2.8382  elapsed 8s
+epoch 02  train 2.7184  val 2.6475  elapsed 15s
+epoch 03  train 2.5550  val 2.5698  elapsed 22s
+epoch 04  train 2.4442  val 2.5101  elapsed 29s
+epoch 05  train 2.3565  val 2.5027  elapsed 37s
+epoch 06  train 2.2775  val 2.4979  elapsed 44s
+epoch 07  train 2.1910  val 2.5031  elapsed 52s
+epoch 08  train 2.1103  val 2.5279  elapsed 59s
+early stopping
+{
+ "spoiler_f1": 0.5130215625875105,
+ "spoiler_precision": 0.45960863020572,
+ "spoiler_recall": 0.5804816223067174,
+ "spoiler_auc": 0.737463592281707,
+ "rating_mae": 1.3005,
+ "rating_rmse": 2.0992458963478606,
+ "rating_within1": 0.6666666666666666,
+ "rating_acc": 0.39516666666666667
+}
+params=3,014,547  time=59s
+##### --model transformer --embedding glove --max-len 512
+== transformer_glove_lam1.0_len512 on mps
+[glove] embedding coverage: 27531/30002 vocab words
+epoch 01  train 2.8687  val 2.6948  elapsed 336s
+epoch 02  train 2.6456  val 2.6162  elapsed 743s
+epoch 03  train 2.5402  val 2.5552  elapsed 1097s
+epoch 04  train 2.4488  val 2.6543  elapsed 1478s
+epoch 05  train 2.3696  val 2.6249  elapsed 1837s
+early stopping
+{
+ "spoiler_f1": 0.5212224108658744,
+ "spoiler_precision": 0.39183152520740266,
+ "spoiler_recall": 0.7782002534854245,
+ "spoiler_auc": 0.7463813694518535,
+ "rating_mae": 1.4453333333333334,
+ "rating_rmse": 2.319410844733349,
+ "rating_within1": 0.638,
+ "rating_acc": 0.37616666666666665
+}
+params=3,296,019  time=1837s
+##### --model transformer --embedding glove --lam 0.25 --tag lamtune_transformer_0.25
+== lamtune_transformer_0.25 on mps
+[glove] embedding coverage: 27531/30002 vocab words
+epoch 01  train 1.4745  val 1.4263  elapsed 74s
+epoch 02  train 1.3926  val 1.3718  elapsed 148s
+epoch 03  train 1.3376  val 1.3975  elapsed 222s
+epoch 04  train 1.2764  val 1.4806  elapsed 296s
+early stopping
+{
+ "spoiler_f1": 0.5080875356803045,
+ "spoiler_precision": 0.4067022086824067,
+ "spoiler_recall": 0.6768060836501901,
+ "spoiler_auc": 0.7195530871968077,
+ "rating_mae": 2.3898333333333333,
+ "rating_rmse": 3.5066365651433,
+ "rating_within1": 0.4756666666666667,
+ "rating_acc": 0.3195
+}
+params=3,296,019  time=296s
+##### --model transformer --embedding glove --lam 0.5 --tag lamtune_transformer_0.5
+== lamtune_transformer_0.5 on mps
+[glove] embedding coverage: 27531/30002 vocab words
+epoch 01  train 1.9529  val 1.8520  elapsed 74s
+epoch 02  train 1.8276  val 1.8132  elapsed 148s
+epoch 03  train 1.7652  val 1.8195  elapsed 222s
+epoch 04  train 1.7116  val 1.8449  elapsed 298s
+early stopping
+{
+ "spoiler_f1": 0.49337260677466865,
+ "spoiler_precision": 0.4026442307692308,
+ "spoiler_recall": 0.6368821292775665,
+ "spoiler_auc": 0.7150008684541345,
+ "rating_mae": 2.0756666666666668,
+ "rating_rmse": 3.1594830800834073,
+ "rating_within1": 0.5333333333333333,
+ "rating_acc": 0.3425
+}
+params=3,296,019  time=298s
+##### --model transformer --embedding glove --lam 1.0 --tag lamtune_transformer_1.0
+== lamtune_transformer_1.0 on mps
+[glove] embedding coverage: 27531/30002 vocab words
+epoch 01  train 2.9172  val 2.7374  elapsed 74s
+epoch 02  train 2.6910  val 2.6438  elapsed 148s
+epoch 03  train 2.5878  val 2.5997  elapsed 226s
+epoch 04  train 2.5086  val 2.6649  elapsed 304s
+epoch 05  train 2.4299  val 2.6961  elapsed 380s
+early stopping
+{
+ "spoiler_f1": 0.49742870500233755,
+ "spoiler_precision": 0.3940740740740741,
+ "spoiler_recall": 0.6742712294043093,
+ "spoiler_auc": 0.7262974360826355,
+ "rating_mae": 1.5326666666666666,
+ "rating_rmse": 2.4533650360270483,
+ "rating_within1": 0.6253333333333333,
+ "rating_acc": 0.3725
+}
+params=3,296,019  time=380s
+##### --model transformer --embedding glove --lam 2.0 --tag lamtune_transformer_2.0
+== lamtune_transformer_2.0 on mps
+[glove] embedding coverage: 27531/30002 vocab words
+epoch 01  train 4.8230  val 4.5012  elapsed 74s
+epoch 02  train 4.4390  val 4.3971  elapsed 148s
+epoch 03  train 4.2465  val 4.3034  elapsed 229s
+epoch 04  train 4.1082  val 4.3629  elapsed 304s
+epoch 05  train 3.9636  val 4.4211  elapsed 381s
+early stopping
+{
+ "spoiler_f1": 0.5012711864406779,
+ "spoiler_precision": 0.3765117759388924,
+ "spoiler_recall": 0.7496831432192649,
+ "spoiler_auc": 0.7208204426651166,
+ "rating_mae": 1.496,
+ "rating_rmse": 2.3811061855084636,
+ "rating_within1": 0.6236666666666667,
+ "rating_acc": 0.3715
+}
+params=3,296,019  time=381s
+##### --model mlp --embedding glove --seed 43
+== mlp_glove_lam1.0_s43 on mps
+[glove] embedding coverage: 27514/30002 vocab words
+epoch 01  train 3.0366  val 2.8446  elapsed 7s
+epoch 02  train 2.7386  val 2.6800  elapsed 14s
+epoch 03  train 2.5782  val 2.5997  elapsed 22s
+epoch 04  train 2.4702  val 2.5659  elapsed 29s
+epoch 05  train 2.3762  val 2.5594  elapsed 37s
+epoch 06  train 2.2915  val 2.5649  elapsed 44s
+epoch 07  train 2.2085  val 2.5919  elapsed 51s
+early stopping
+{
+ "spoiler_f1": 0.5029599810561213,
+ "spoiler_precision": 0.4015122873345936,
+ "spoiler_recall": 0.6730038022813688,
+ "spoiler_auc": 0.7213210219211582,
+ "rating_mae": 1.5405,
+ "rating_rmse": 2.48458581390675,
+ "rating_within1": 0.622,
+ "rating_acc": 0.3865
+}
+params=3,014,547  time=51s
+##### --model transformer --embedding glove --seed 43
+== transformer_glove_lam1.0_s43 on mps
+[glove] embedding coverage: 27514/30002 vocab words
+epoch 01  train 2.9178  val 2.6904  elapsed 76s
+epoch 02  train 2.6466  val 2.6347  elapsed 152s
+epoch 03  train 2.5411  val 2.6245  elapsed 228s
+epoch 04  train 2.4410  val 2.6378  elapsed 309s
+epoch 05  train 2.3330  val 2.7262  elapsed 393s
+early stopping
+{
+ "spoiler_f1": 0.49045521292217326,
+ "spoiler_precision": 0.4570333880678708,
+ "spoiler_recall": 0.5291508238276299,
+ "spoiler_auc": 0.7308141857826893,
+ "rating_mae": 1.4978333333333333,
+ "rating_rmse": 2.3786200481231408,
+ "rating_within1": 0.6318333333333334,
+ "rating_acc": 0.366
+}
+params=3,296,019  time=393s
+##### --model mlp --embedding glove --seed 44
+== mlp_glove_lam1.0_s44 on mps
+[glove] embedding coverage: 27506/30002 vocab words
+epoch 01  train 3.0575  val 2.8609  elapsed 8s
+epoch 02  train 2.7716  val 2.6848  elapsed 15s
+epoch 03  train 2.6201  val 2.6031  elapsed 22s
+epoch 04  train 2.5146  val 2.5732  elapsed 30s
+epoch 05  train 2.4272  val 2.5302  elapsed 37s
+epoch 06  train 2.3507  val 2.5240  elapsed 45s
+epoch 07  train 2.2741  val 2.5378  elapsed 52s
+epoch 08  train 2.1918  val 2.5759  elapsed 59s
+early stopping
+{
+ "spoiler_f1": 0.5141980046047583,
+ "spoiler_precision": 0.43114543114543114,
+ "spoiler_recall": 0.6368821292775665,
+ "spoiler_auc": 0.7293034195309889,
+ "rating_mae": 1.4525,
+ "rating_rmse": 2.3666079804930376,
+ "rating_within1": 0.6525,
+ "rating_acc": 0.3935
+}
+params=3,014,547  time=59s
+##### --model transformer --embedding glove --seed 44
+== transformer_glove_lam1.0_s44 on mps
+[glove] embedding coverage: 27506/30002 vocab words
+epoch 01  train 2.8862  val 2.7858  elapsed 76s
+epoch 02  train 2.6680  val 2.6106  elapsed 152s
+epoch 03  train 2.5563  val 2.6107  elapsed 228s
+epoch 04  train 2.4734  val 2.6295  elapsed 304s
+early stopping
+{
+ "spoiler_f1": 0.5171140113272593,
+ "spoiler_precision": 0.42287555376560615,
+ "spoiler_recall": 0.6653992395437263,
+ "spoiler_auc": 0.7414404243329957,
+ "rating_mae": 1.7766666666666666,
+ "rating_rmse": 2.8122944369322354,
+ "rating_within1": 0.591,
+ "rating_acc": 0.36333333333333334
+}
+params=3,296,019  time=304s
+##### --model bilstm_attn --embedding glove --max-len 512
+== bilstm_attn_glove_lam1.0_len512 on mps
+[glove] embedding coverage: 27531/30002 vocab words
+epoch 01  train 2.8702  val 2.6366  elapsed 450s
+epoch 02  train 2.5517  val 2.4737  elapsed 896s
+epoch 03  train 2.4048  val 2.4418  elapsed 1343s
+epoch 04  train 2.2584  val 2.4867  elapsed 1788s
+epoch 05  train 2.1077  val 2.5742  elapsed 2235s
+early stopping
+{
+ "spoiler_f1": 0.539806838945445,
+ "spoiler_precision": 0.45894363071460276,
+ "spoiler_recall": 0.6552598225602028,
+ "spoiler_auc": 0.7579664186269941,
+ "rating_mae": 1.2983333333333333,
+ "rating_rmse": 2.137755832643195,
+ "rating_within1": 0.6768333333333333,
+ "rating_acc": 0.4161666666666667
+}
+params=3,303,059  time=2235s
+##### --model bilstm_attn --embedding glove --seed 43
+== bilstm_attn_glove_lam1.0_s43 on mps
+[glove] embedding coverage: 27514/30002 vocab words
+epoch 01  train 2.9063  val 2.6548  elapsed 230s
+epoch 02  train 2.5809  val 2.5461  elapsed 459s
+epoch 03  train 2.4298  val 2.5042  elapsed 689s
+epoch 04  train 2.2921  val 2.6031  elapsed 919s
+epoch 05  train 2.1255  val 2.6452  elapsed 1154s
+early stopping
+{
+ "spoiler_f1": 0.5219865494050698,
+ "spoiler_precision": 0.4409965034965035,
+ "spoiler_recall": 0.6394169835234474,
+ "spoiler_auc": 0.7376883728608943,
+ "rating_mae": 1.4685,
+ "rating_rmse": 2.3525518060183077,
+ "rating_within1": 0.6318333333333334,
+ "rating_acc": 0.38766666666666666
+}
+params=3,303,059  time=1154s
+##### --model bilstm --embedding glove --seed 43
+== bilstm_glove_lam1.0_s43 on mps
+[glove] embedding coverage: 27514/30002 vocab words
+epoch 01  train 3.0564  val 2.8847  elapsed 204s
+epoch 02  train 2.7923  val 2.7218  elapsed 404s
+epoch 03  train 2.5920  val 2.5950  elapsed 816s
+epoch 04  train 2.4473  val 2.5847  elapsed 1016s
+epoch 05  train 2.2930  val 2.6103  elapsed 1204s
+epoch 06  train 2.1410  val 2.7638  elapsed 1391s
+early stopping
+{
+ "spoiler_f1": 0.5185891325071497,
+ "spoiler_precision": 0.4155844155844156,
+ "spoiler_recall": 0.6894803548795945,
+ "spoiler_auc": 0.7398684650259476,
+ "rating_mae": 1.4636666666666667,
+ "rating_rmse": 2.3707945222365154,
+ "rating_within1": 0.6415,
+ "rating_acc": 0.3865
+}
+params=3,270,035  time=1391s
+##### --model bilstm_attn --embedding glove --seed 44
+== bilstm_attn_glove_lam1.0_s44 on mps
+[glove] embedding coverage: 27506/30002 vocab words
+epoch 01  train 2.9241  val 2.7515  elapsed 212s
+epoch 02  train 2.6360  val 2.5871  elapsed 422s
+epoch 03  train 2.4782  val 2.4877  elapsed 632s
+epoch 04  train 2.3389  val 2.5287  elapsed 842s
+epoch 05  train 2.1961  val 2.6659  elapsed 1054s
+early stopping
+{
+ "spoiler_f1": 0.5132058287795993,
+ "spoiler_precision": 0.40049751243781095,
+ "spoiler_recall": 0.7141951837769328,
+ "spoiler_auc": 0.7344919314018684,
+ "rating_mae": 1.3115,
+ "rating_rmse": 2.1182146570480844,
+ "rating_within1": 0.671,
+ "rating_acc": 0.39716666666666667
+}
+params=3,303,059  time=1054s
+##### --model bilstm --embedding glove --seed 44
+== bilstm_glove_lam1.0_s44 on mps
+[glove] embedding coverage: 27506/30002 vocab words
+epoch 01  train 3.0498  val 2.9662  elapsed 172s
+epoch 02  train 2.8001  val 2.7508  elapsed 345s
+epoch 03  train 2.6145  val 2.6414  elapsed 544s
+epoch 04  train 2.4625  val 2.5967  elapsed 771s
+epoch 05  train 2.3177  val 2.6056  elapsed 965s
+epoch 06  train 2.1628  val 2.7126  elapsed 1136s
+early stopping
+{
+ "spoiler_f1": 0.5001530456075911,
+ "spoiler_precision": 0.4837181764357608,
+ "spoiler_recall": 0.517743979721166,
+ "spoiler_auc": 0.7153174386163433,
+ "rating_mae": 1.4015,
+ "rating_rmse": 2.2668259747938304,
+ "rating_within1": 0.6541666666666667,
+ "rating_acc": 0.3888333333333333
+}
+params=3,270,035  time=1136s
+ALL_DONE

@@ -1,0 +1,61 @@
+##### --model transformer --embedding glove
+== transformer_glove_lam1.0 on mps
+[glove] embedding coverage: 27531/30002 vocab words
+epoch 01  train 2.9126  val 2.7014  elapsed 74s
+epoch 02  train 2.6847  val 2.6298  elapsed 147s
+epoch 03  train 2.5790  val 2.6208  elapsed 220s
+epoch 04  train 2.5000  val 2.6095  elapsed 297s
+epoch 05  train 2.4170  val 2.6742  elapsed 376s
+epoch 06  train 2.3290  val 2.6988  elapsed 452s
+early stopping
+{
+ "spoiler_f1": 0.5054285054285055,
+ "spoiler_precision": 0.3976735732460923,
+ "spoiler_recall": 0.6932826362484157,
+ "spoiler_auc": 0.7272401960700013,
+ "rating_mae": 1.5725,
+ "rating_rmse": 2.496430785474868,
+ "rating_within1": 0.6176666666666667,
+ "rating_acc": 0.36883333333333335
+}
+params=3,296,019  time=452s
+##### --model bilstm --embedding glove
+== bilstm_glove_lam1.0 on mps
+[glove] embedding coverage: 27531/30002 vocab words
+epoch 01  train 3.0637  val 2.9224  elapsed 177s
+epoch 02  train 2.8228  val 2.7462  elapsed 357s
+epoch 03  train 2.6378  val 2.6250  elapsed 538s
+epoch 04  train 2.4985  val 2.6320  elapsed 717s
+epoch 05  train 2.3499  val 2.6259  elapsed 900s
+early stopping
+{
+ "spoiler_f1": 0.4926730672056594,
+ "spoiler_precision": 0.4096638655462185,
+ "spoiler_recall": 0.6178707224334601,
+ "spoiler_auc": 0.7041937019591522,
+ "rating_mae": 1.5711666666666666,
+ "rating_rmse": 2.4928230315581303,
+ "rating_within1": 0.6136666666666667,
+ "rating_acc": 0.37683333333333335
+}
+params=3,270,035  time=900s
+##### --model bilstm_attn --embedding glove
+== bilstm_attn_glove_lam1.0 on mps
+[glove] embedding coverage: 27531/30002 vocab words
+epoch 01  train 2.8934  val 2.6681  elapsed 199s
+epoch 02  train 2.6009  val 2.5466  elapsed 409s
+epoch 03  train 2.4601  val 2.5094  elapsed 617s
+epoch 04  train 2.3145  val 2.5544  elapsed 825s
+epoch 05  train 2.1721  val 2.6392  elapsed 1041s
+early stopping
+{
+ "spoiler_f1": 0.5202961450089354,
+ "spoiler_precision": 0.4356562633604104,
+ "spoiler_recall": 0.6457541191381495,
+ "spoiler_auc": 0.7374495479739224,
+ "rating_mae": 1.3703333333333334,
+ "rating_rmse": 2.214873961801589,
+ "rating_within1": 0.6546666666666666,
+ "rating_acc": 0.39966666666666667
+}
+params=3,303,059  time=1041s
